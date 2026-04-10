@@ -34,7 +34,7 @@ echo "Version 0.0.1; Copyright 2026, Christian Drotleff"
 echo ""
 echo "$HR"
 echo "DISCLAIMER:"
-echo "CDendro Manager is an unofficial community project for running CDendro and CooRecorder on Linux that is in no way supported by or otherwise affiliated with Cybis Elektronik & Data AB. Any issues should therefore be reported to <GH-Link> and not Cybis Elektronik & Data AB."
+echo "CDendro Manager is an unofficial community project for running CDendro and CooRecorder on Linux that is in no way supported by or otherwise affiliated with Cybis Elektronik & Data AB. Any issues should therefore be reported to  github.com/wolrechris/cdendro-linux-manager and not Cybis Elektronik & Data AB."
 echo "$HR"
 echo ""
 
