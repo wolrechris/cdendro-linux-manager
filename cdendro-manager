@@ -43,7 +43,7 @@ if [ "$#" -lt 1 ]; then
     echo "No installer file specified."
 else
     if [ -e "$1" ]; then
-        INSTALLER_FILE="$1"
+        INSTALLER_FILE="$(realpath $1)"
     else
         echo "File does not exist: $1"
         exit 1
